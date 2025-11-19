@@ -1,0 +1,16 @@
+/* mq desktops */
+@media (max-width: 1279px) {
+  main {
+    padding: 1.5rem;
+    .contener{
+    flex-direction: column;
+    text-align: center;
+  }
+    .item1, .item2 {
+    flex: 1 1 100%;
+  }
+    iframe {
+    max-width: 100%;
+  }
+  }  
+}

@@ -1,0 +1,20 @@
+//con parametros
+@mixin border($border, $padding){
+    border-radius: $border;
+    padding: $padding;
+}
+
+
+
+//sin parametros
+@mixin main ($padding){
+    padding: $padding;
+}
+
+@mixin contenedor{
+    display: flex;
+    flex-wrap: nowrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 2rem;
+}
