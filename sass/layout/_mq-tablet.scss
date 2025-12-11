@@ -20,4 +20,19 @@
   .item1, .item2 {
     padding: 1rem;
   }
+
+  .contenedor-columnas{
+    flex-direction:column;
+  }
+  .videos-contenedor{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(2, auto);
+    gap: 20px;
+  }
+  div .iconos{
+    flex-direction: row;
+    justify-content: center;
+    gap: 20px;
+  }
 }

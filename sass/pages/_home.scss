@@ -27,7 +27,10 @@ main{
     @include main(2rem);
     h1 span, h2 span, h3 span{
     color: $color-primario;
+    background-size: cover;        
+    background-position: center;
 }
+
 .contenedor{
     @include contenedor;
     .item1{
@@ -41,6 +44,7 @@ main{
         @include border(15px, 1.3rem);
     }
 }
+
 }
 
 /* estilos de section */
@@ -57,5 +61,40 @@ section{
          border: none;        
          border-radius: 10px;
          margin-top: 1rem;
+    }
+    .contacto{
+        background-size: cover;
+        background-position: center;
+        padding: $padding;
+        text-align: center;
+        color: $color-tipografia;
+    }
+    .contacto h2{
+        font-size: 40px;
+        margin-bottom: 20px;
+    }
+    .iconos img {
+        width: 50px;
+        margin: 0 10px;
+        transition: transform 0.2s;
+    }
+    .iconos img {
+       transform: scale(1.1);
+    }
+    h3 span{
+       color: $color-primario;
+    }
+    div{
+       display: flex;
+       flex-direction: column;
+       align-items:center;
+    }
+    .videos-contenedor{
+       display: grid;
+       justify-content: space-around;
+       padding: 15px;
+       flex-wrap: wrap;
+       grid-template-columns: 1fr 1fr 1fr;
+       gap: 25px;
     }
 }

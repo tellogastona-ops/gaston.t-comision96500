@@ -9,6 +9,8 @@
 //sin parametros
 @mixin main ($padding){
     padding: $padding;
+    background-size: cover;        
+    background-position: center;
 }
 
 @mixin contenedor{
@@ -18,3 +20,14 @@
     align-items: center;
     gap: 2rem;
 }
+
+@mixin section($padding){
+    .contacto{
+        background-size: cover;
+        background-position: center;
+        padding: $padding;
+        text-align: center;
+        color: $color-tipografia;
+    }
+}
+

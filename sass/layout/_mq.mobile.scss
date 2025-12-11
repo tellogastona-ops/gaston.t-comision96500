@@ -20,4 +20,10 @@
   .item1, .item2 {
     padding: 1rem;
   }
+
+  div .iconos{
+    flex-direction: row;
+    justify-content: center;
+    gap: 20px;
+  }
 }
